@@ -1,0 +1,86 @@
+{
+  "doc_number": "",
+  "version": "Ver 1.0",
+  "classification": "商密",
+  "date": "2026-07-20",
+  "client_name": "浙江移动",
+  "version_records": [
+    {
+      "version": "V1.0",
+      "date": "2026-07-20",
+      "person": "",
+      "description": "创建"
+    }
+  ],
+  "assets": [
+    {
+      "category": "WEB",
+      "name": "",
+      "url": "",
+      "ip": ""
+    },
+    {
+      "category": "微网站",
+      "name": "",
+      "url": "",
+      "ip": ""
+    },
+    {
+      "category": "APP",
+      "name": "",
+      "url": "",
+      "ip": ""
+    },
+    {
+      "category": "其他",
+      "name": "",
+      "url": "",
+      "ip": ""
+    },
+    {
+      "category": "WEB",
+      "name": "",
+      "url": "",
+      "ip": ""
+    }
+  ],
+  "personnel": [
+    {
+      "index": "1",
+      "role": "项目经理",
+      "name": "",
+      "contact": "",
+      "duty": "实施计划与过程管理"
+    },
+    {
+      "index": "2",
+      "role": "技术负责人",
+      "name": "",
+      "contact": "",
+      "duty": "项目实施技术管理"
+    },
+    {
+      "index": "3",
+      "role": "项目成员",
+      "name": "",
+      "contact": "",
+      "duty": "渗透测试实施"
+    }
+  ],
+  "applications": [
+    {
+      "name": "",
+      "vulnerabilities": [
+        {
+          "name": "",
+          "severity": "低危",
+          "risk_url": "",
+          "risk_description": "",
+          "target_interface": "",
+          "image_paths": [],
+          "fix_suggestions": []
+        }
+      ]
+    }
+  ]
+}
